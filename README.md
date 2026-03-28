@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Nest js and python<br>👯 I’m looking to collaborate on web, cli and desktop apps -> node/python based<br>🌱 I’m currently learning microservices, aws, langchain<br>💬 Ask me about web development , cli development , desktop development, Gen Ai, LLM, Rag <br>⚡ Intrusted in Cloud computing and AI
+🔭 I’m currently working on Nest js and python<br>👯 I’m looking to collaborate on web, cli and desktop apps -> node/python based<br>🌱 I’m currently learning microservices, aws, langchain<br>💬 Ask me about web development , cli development , desktop development, Gen Ai, LLM, Rag, Mcp, System design, Infrastructure <br>⚡ Intrusted in Cloud computing and AI
 
 
 ## 🌐 Socials:

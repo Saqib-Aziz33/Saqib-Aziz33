@@ -19,16 +19,16 @@ I care about clean architecture, maintainable code, and systems that actually sc
 
 ## 🔭 What I'm working on
 
-- 🤖 AI-powered SaaS — RAG pipelines, MCP servers, multi-model systems
+- 🤖 AI-powered SaaS — RAG pipelines, MCP servers, multi-model systems, AI Agents
 - 🏗️ Cloud-native backends — Docker, CI/CD, microservices on AWS & GCP
 - ⚡ Real-time systems — WebSocket & MQTT for mobile and web
-- 🔗 Automation — LinkedIn tooling, Telegram bots, browser extensions
+- 🔗 Automation — LinkedIn tooling, Telegram bots, browser extensions, Scripts, CLI tools
 
 ---
 
 ## 💬 Ask me about
 
-System design · GenAI & RAG · MCP servers · Full stack architecture · Cloud infrastructure · Payment gateway integrations · Real-time systems · Browser extensions · Desktop apps
+System design · GenAI & RAG · MCP servers · AI Agents · AI Workflows · Full stack architecture · Cloud infrastructure · Payment gateway integrations · Real-time systems · Browser extensions · Desktop apps
 
 ---
 

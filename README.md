@@ -1,6 +1,7 @@
 ### Full Stack Engineer · Pakistan · Open to remote opportunities
 
 ![GenAI & RAG](https://img.shields.io/badge/GenAI_%26_RAG-7F77DD?style=flat-square&logoColor=white)
+![Agentic AI & Workflows](https://img.shields.io/badge/Agentic_%26_Workflow-7F77D?style=flat-square&logoColor=white)
 ![Next.js · NestJS](https://img.shields.io/badge/Next.js_%C2%B7_NestJS-1D9E75?style=flat-square&logoColor=white)
 ![Cloud Native](https://img.shields.io/badge/Cloud_Native-378ADD?style=flat-square&logoColor=white)
 ![Python · FastAPI](https://img.shields.io/badge/Python_%C2%B7_FastAPI-BA7517?style=flat-square&logoColor=white)

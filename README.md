@@ -11,7 +11,7 @@
 
 ## 🧑‍💻 About me
 
-I build production-grade full stack systems — AI-powered SaaS platforms, cloud-native backends, real-time APIs, Chrome extensions, and desktop apps. Currently shipping GenAI products, I architect RAG pipelines, multi-model orchestration, MCP server integrations and AI Agents workflows.
+I build production-grade multi tenant full stack systems — AI-powered SaaS platforms, cloud-native backends, real-time APIs, Chrome extensions, and desktop apps. Currently shipping GenAI products, I architect RAG pipelines, multi-model orchestration, MCP server integrations and AI Agents workflows.
 
 I care about clean architecture, maintainable code, and systems that actually scale.
 
@@ -19,10 +19,10 @@ I care about clean architecture, maintainable code, and systems that actually sc
 
 ## 🔭 What I'm working on
 
-- 🤖 AI-powered SaaS — RAG pipelines, MCP servers, multi-model systems, AI Agents
+- 🤖 AI-powered SaaS — RAG pipelines, MCP servers, multi-model systems, AI Agents, Multi agent systems
 - 🏗️ Cloud-native backends — Docker, CI/CD, microservices on AWS & GCP
 - ⚡ Real-time systems — WebSocket & MQTT for mobile and web
-- 🔗 Automation — LinkedIn tooling, Telegram bots, browser extensions, Scripts, CLI tools
+- 🔗 Automation — LinkedIn tooling, Telegram bots, browser extensions, Scripts, CLI tools, N8N
 
 ---
 

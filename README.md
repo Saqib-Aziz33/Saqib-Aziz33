@@ -4,7 +4,16 @@
 
 Based in Rawalpindi, Pakistan · Open to remote opportunities
 
-[LinkedIn](https://www.linkedin.com/in/saqib-aziz41/) · [Email](mailto:saqib.aziz41@gmail.com)
+![Lead AI Engineer](https://img.shields.io/badge/Lead_AI_Engineer-7C3AED?style=for-the-badge)
+![Agentic AI and RAG](https://img.shields.io/badge/Agentic_AI_%26_RAG-0F766E?style=for-the-badge)
+![Full-Stack Engineering](https://img.shields.io/badge/Full--Stack_Engineering-2563EB?style=for-the-badge)
+![Cloud and LLM Deployment](https://img.shields.io/badge/Cloud_%26_LLM_Deployment-334155?style=for-the-badge)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/saqib-aziz41/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Saqib-Aziz33/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saqib.aziz41@gmail.com)
+
+---
 
 I build AI products and the software around them: agent workflows, retrieval services, APIs, user interfaces, and cloud deployments. My background spans full-stack web development, real-time systems, Chrome extensions, mobile contributions, and Electron desktop applications.
 
@@ -53,17 +62,88 @@ I built **Zimo Opus**, an Electron app with login, timed work sessions, and peri
 
 ## Technologies I work with
 
-| Area | Tools and technologies |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, SQL |
-| Frontend | React, Next.js, Tailwind CSS, Redux, Zustand, TanStack Query, GSAP |
-| Backend | Node.js, NestJS, Express, FastAPI, Pydantic |
-| Agents and AI | LangChain, LangGraph, Deep Agents, OpenAI, Vertex AI, Langfuse |
-| Retrieval and model serving | Qdrant, ChromaDB, BM25, Qwen fine-tuning, vLLM |
-| Databases and background work | MongoDB, MySQL, PostgreSQL, Sequelize, Prisma, Redis, Celery |
-| Cloud and delivery | Google Cloud, AWS Lambda, Amazon S3, Cloudflare, Docker, Linux, Nginx, GitHub Actions |
-| Real-time and application platforms | WebSockets, MQTT, React Native, Electron, Chrome extensions |
-| Testing and automation | Playwright, pytest, Jest, Grafana k6, n8n |
+![Core development tools: TypeScript, JavaScript, Python, React, Next.js, Node.js, NestJS, FastAPI, Google Cloud, AWS, and Docker](https://skillicons.dev/icons?i=ts,js,py,react,nextjs,nodejs,nestjs,fastapi,gcp,aws,docker&perline=11)
+
+### Languages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155?style=for-the-badge)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-0E100F?style=for-the-badge&logo=gsap&logoColor=88CE02)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-20232A?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+
+### Agents and AI
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![Deep Agents](https://img.shields.io/badge/Deep_Agents-7C3AED?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
+![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0F172A?style=for-the-badge)
+
+### Retrieval and model serving
+
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-F59E0B?style=for-the-badge&logoColor=white)
+![BM25](https://img.shields.io/badge/BM25-0F766E?style=for-the-badge)
+![Qwen Fine-Tuning](https://img.shields.io/badge/Qwen_Fine--Tuning-7C3AED?style=for-the-badge)
+![vLLM](https://img.shields.io/badge/vLLM-2563EB?style=for-the-badge)
+
+### Databases and background work
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+
+### Cloud and delivery
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-232F3E?style=for-the-badge)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### Real-time and application platforms
+
+![WebSockets](https://img.shields.io/badge/WebSockets-0F766E?style=for-the-badge)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+
+### Testing and automation
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Grafana k6](https://img.shields.io/badge/Grafana_k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+---
 
 ## How I approach engineering
 

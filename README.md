@@ -1,47 +1,74 @@
-### Senior Full-Stack Software Engineer · AI & Cloud Solutions Specialist · Pakistan (Open to remote)
+# Hi, I'm Saqib Aziz
 
-![GenAI & RAG](https://img.shields.io/badge/GenAI_%26_RAG-7F77DD?style=flat-square&logoColor=white)
-![Agentic AI & Workflows](https://img.shields.io/badge/AgenticAI_%26_Workflow-7F77D?style=flat-square&logoColor=white)
-![Next.js · NestJS](https://img.shields.io/badge/Next.js_%C2%B7_NestJS-1D9E75?style=flat-square&logoColor=white)
-![Cloud Native](https://img.shields.io/badge/Cloud_Native-378ADD?style=flat-square&logoColor=white)
-![Python · FastAPI](https://img.shields.io/badge/Python_%C2%B7_FastAPI-BA7517?style=flat-square&logoColor=white)
-![4+ years exp.](https://img.shields.io/badge/4%2B_years_exp.-888780?style=flat-square&logoColor=white)
+### Lead AI Engineer · Full-Stack Engineering · AI Product Development
 
----
+Based in Rawalpindi, Pakistan · Open to remote opportunities
 
-## 🧑‍💻 About me
+[LinkedIn](https://www.linkedin.com/in/saqib-aziz41/) · [Email](mailto:saqib.aziz41@gmail.com)
 
-I'm a full-stack engineer specializing in **production-grade, AI-native SaaS platforms** — architecting RAG pipelines, multi-agent systems, and MCP server integrations that turn LLMs into reliable, tool-using products, not demos.
+I build AI products and the software around them: agent workflows, retrieval services, APIs, user interfaces, and cloud deployments. My background spans full-stack web development, real-time systems, Chrome extensions, mobile contributions, and Electron desktop applications.
 
-On the full-stack side, I build multi-tenant systems end-to-end: **Next.js/React** frontends, **Node.js (NestJS/Express)** and **Python (FastAPI)** backends, real-time infrastructure over WebSocket/MQTT, and cloud-native deployments on AWS & GCP with Docker and CI/CD.
+I currently work as **Lead AI Engineer at Knowledge Agents through Vizz Web Solutions**, where I lead two engineers, contribute technical decisions, work directly with stakeholders, and deliver end-user demos. My work includes agentic AI, RAG, multi-agent systems, model evaluations, Qwen fine-tuning, and LLM serving.
 
-Currently at **Vizz Web Solutions**, I lead architecture decisions for subscription-based AI SaaS products — from RAG and multi-agent design to payment infrastructure (Stripe, PayPal, Urway) and deployment pipelines. Previously, I led a frontend team at **Zimo Group (UK, remote)**, shipping a file-sharing web app, a Chrome extension, and a desktop app (Electron.js).
+## What I work on
 
-I care about clean architecture, systems that scale past the prototype stage, and closing the gap between "the model works" and "the product works."
+- **AI agents and automation:** Agent workflows, tool calling, multi-agent systems, and integrations.
+- **Retrieval and document processing:** Hybrid search, ingestion pipelines, handwritten-document OCR, and background processing.
+- **Model deployment:** Fine-tuning existing models, inference, vLLM serving, and GPU deployments on Google Cloud Run.
+- **Full-stack applications:** React/Next.js interfaces, Node.js and Python backends, multi-tenant applications, and real-time features.
 
----
+## Selected engineering work
 
-## 🔭 What I'm working on
+### Shared RAG service — Knowledge Agents
 
-- 🤖 **AI-native SaaS** — RAG pipelines, MCP servers, multi-agent orchestration, LangChain/LangGraph workflows
-- 🏗️ **Cloud-native backends** — Docker, CI/CD, microservices on AWS & GCP
-- ⚡ **Real-time systems** — WebSocket & MQTT for mobile and web
-- 🔗 **Automation & tooling** — LinkedIn outreach tooling, Telegram bots, browser extensions, CLI tools, n8n workflows
+I built the initial proof of concept using Gemini File Search and Google Cloud Vision, then implemented the migration from Vertex AI RAG Engine to **Qdrant**.
 
----
+- Implemented ingestion and hybrid retrieval using **BM25, sparse and vector search, and metadata filtering**.
+- Added handwritten-document OCR and Excel ingestion using **Cloud Vision** and **Microsoft MarkItDown**.
+- Used **Celery and Redis** for multi-file background ingestion and query/retrieval telemetry.
 
-## 💬 Ask me about
+The service provides a shared knowledge base for Hoopi, Kagents, and other products in the portfolio.
 
-System design · GenAI & RAG · MCP servers · Multi-agent systems · AI workflow architecture · Full-stack architecture · Cloud infrastructure · Payment gateway integrations · Real-time systems · Browser extensions · Desktop apps
+### Qwen fine-tuning and LLM serving
 
----
+I fine-tuned an existing **Qwen** model on organization data and combined fine-tuning with RAG. I also personally handled inference, **vLLM** serving, and **GPU deployment on Google Cloud Run**.
 
-## 🌐 Socials
+### AI workout backend — Gym AI
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/saqib.aziz.3950) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/saqib_aziz41) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/saqib-aziz41)
+I built the **NestJS backend**, including AI workout generation from onboarding information and a chat feature for changing exercises in a user's workout plan.
 
----
+### Real-time vehicle tracking — Box Tech
 
-# 💻 Tech Stack
+Working with other developers, I contributed to an English/Arabic **MERN application** integrating **flespi** and **Teltonika** devices. My work included backend-mediated API access, custom authorization, and **MQTT/WebSocket** updates for a multi-tenant vehicle-tracking application.
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=for-the-badge&logo=adonisjs&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Green Sock](https://img.shields.io/badge/green%20sock-88CE02?style=for-the-badge&logo=greensock&logoColor=white) ![Handlebars](https://img.shields.io/badge/Handlebars-%23000000?style=for-the-badge&logo=Handlebars.js&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![Pug](https://img.shields.io/badge/Pug-FFF?style=for-the-badge&logo=pug&logoColor=A86454) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
+### Desktop and browser tools — Zimo Group
+
+I built **Zimo Opus**, an Electron app with login, timed work sessions, and periodic screenshots during active tracking, plus its employee activity dashboard in Zimo Team. I also built the **Zimo WS** and **ZiTransfer** Chrome extensions using React.
+
+## Experience
+
+- **Vizz Web Solutions — February 2025–present:** Joined as a Full Stack Engineer and transitioned to AI Engineer in February 2026. My current assignment is Lead AI Engineer at the Knowledge Agents startup through Vizz.
+- **Zimo Group — January 2023–February 2025:** Software Engineer, working remotely with a UK-based employer. I led four team members, designed frontend architecture, contributed backend architecture decisions, implemented AWS Lambda functionality, and trained approximately four to five people from internship through full-time work.
+- **Client work:** Education and certification platforms, a vehicle-tracking application, and two Next.js applications with headless WordPress that I built and deployed.
+
+## Technologies I work with
+
+| Area | Tools and technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, SQL |
+| Frontend | React, Next.js, Tailwind CSS, Redux, Zustand, TanStack Query, GSAP |
+| Backend | Node.js, NestJS, Express, FastAPI, Pydantic |
+| Agents and AI | LangChain, LangGraph, Deep Agents, OpenAI, Vertex AI, Langfuse |
+| Retrieval and model serving | Qdrant, ChromaDB, BM25, Qwen fine-tuning, vLLM |
+| Databases and background work | MongoDB, MySQL, PostgreSQL, Sequelize, Prisma, Redis, Celery |
+| Cloud and delivery | Google Cloud, AWS Lambda, Amazon S3, Cloudflare, Docker, Linux, Nginx, GitHub Actions |
+| Real-time and application platforms | WebSockets, MQTT, React Native, Electron, Chrome extensions |
+| Testing and automation | Playwright, pytest, Jest, Grafana k6, n8n |
+
+## How I approach engineering
+
+I take time to understand the problem, make architectural decisions, and stay involved in implementation. My foundations come from building systems manually; today I also use agentic coding tools as part of my development workflow.
+
+I'm interested in **AI Engineer** and **Forward Deployed Engineer** opportunities, with a preference for remote work. I'm also open to relocation with visa sponsorship.
+
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/saqib-aziz41/) · [saqib.aziz41@gmail.com](mailto:saqib.aziz41@gmail.com)
